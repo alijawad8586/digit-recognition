@@ -1,2 +1,22 @@
-# digit-recognition
-I developed a deep learning model using TensorFlow &amp; Keras that recognizes handwritten digits (0–9).  Trained on the MNIST dataset  Tested on real-world images (black background + white digit, inverted preprocessing)  Achieved accurate predictions with visualization of results  Built a pipeline for image preprocessing → prediction → confidence scor
+# Handwritten Digit Recognition using Deep Learning
+
+This project demonstrates how to build and train a simple neural network in TensorFlow/Keras to recognize handwritten digits.
+
+## Features
+- Uses MNIST dataset (70,000 images)
+- Preprocessing pipeline for real-world images
+- Model evaluation with training/validation accuracy
+- Visualization of predictions with confidence score
+
+## Tech Stack
+- Python
+- TensorFlow / Keras
+- OpenCV
+- NumPy
+- Matplotlib
+
+## Example Prediction
+Input Image: Digit "8"  
+Model Prediction: "7" (Confidence: 100%)
+
+👉 Shows how preprocessing and better models (CNNs) can improve accuracy.
